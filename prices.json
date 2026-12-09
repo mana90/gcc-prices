@@ -1,64 +1,64 @@
 {
-  "last_updated": "2026-12-08T19:10:22.883208",
+  "last_updated": "2026-12-09T12:07:37.172511",
   "oil": {
     "brent": {
-      "AED": 332.1,
-      "SAR": 339.11,
-      "QAR": 329.17,
-      "KWD": 27.96,
-      "BHD": 34.0,
-      "OMR": 34.77
+      "AED": 324.47,
+      "SAR": 331.31,
+      "QAR": 321.59,
+      "KWD": 27.28,
+      "BHD": 33.22,
+      "OMR": 33.97
     },
     "wti": {
-      "AED": 300.92,
-      "SAR": 307.27,
-      "QAR": 298.26,
-      "KWD": 25.34,
-      "BHD": 30.81,
-      "OMR": 31.51
+      "AED": 302.58,
+      "SAR": 308.96,
+      "QAR": 299.9,
+      "KWD": 25.44,
+      "BHD": 30.98,
+      "OMR": 31.68
     }
   },
   "metals": {
     "gold_per_gram": {
       "24K": {
-        "AED": 455.0,
-        "SAR": 464.6,
-        "QAR": 450.97,
-        "KWD": 38.31,
-        "BHD": 46.58,
-        "OMR": 47.64
+        "AED": 452.0,
+        "SAR": 461.54,
+        "QAR": 448.0,
+        "KWD": 38.0,
+        "BHD": 46.28,
+        "OMR": 47.32
       },
       "22K": {
-        "AED": 421.25,
-        "SAR": 430.14,
-        "QAR": 417.52,
-        "KWD": 35.47,
-        "BHD": 43.13,
-        "OMR": 44.1
+        "AED": 418.5,
+        "SAR": 427.33,
+        "QAR": 414.8,
+        "KWD": 35.18,
+        "BHD": 42.85,
+        "OMR": 43.82
       },
       "21K": {
-        "AED": 404.0,
-        "SAR": 412.53,
-        "QAR": 400.42,
-        "KWD": 34.01,
-        "BHD": 41.36,
-        "OMR": 42.3
+        "AED": 401.25,
+        "SAR": 409.72,
+        "QAR": 397.7,
+        "KWD": 33.73,
+        "BHD": 41.08,
+        "OMR": 42.01
       },
       "18K": {
-        "AED": 346.25,
-        "SAR": 353.56,
-        "QAR": 343.19,
-        "KWD": 29.15,
-        "BHD": 35.45,
-        "OMR": 36.25
+        "AED": 344.0,
+        "SAR": 351.26,
+        "QAR": 340.96,
+        "KWD": 28.92,
+        "BHD": 35.22,
+        "OMR": 36.02
       },
       "14K": {
-        "AED": 270.0,
-        "SAR": 275.7,
-        "QAR": 267.61,
-        "KWD": 22.73,
-        "BHD": 27.64,
-        "OMR": 28.27
+        "AED": 268.25,
+        "SAR": 273.91,
+        "QAR": 265.88,
+        "KWD": 22.55,
+        "BHD": 27.46,
+        "OMR": 28.08
       }
     }
   },
@@ -100,86 +100,86 @@
     "USD_AED": 3.6725,
     "USD_SAR": 3.75,
     "USD_QAR": 3.64,
-    "USD_KWD": 0.309205,
+    "USD_KWD": 0.308718,
     "USD_BHD": 0.376,
     "USD_OMR": 0.384497
   },
   "crypto": {
     "BTC": {
       "name": "BTC",
-      "usd_price": 47730.65,
-      "percent_change_24h": 0.11,
+      "usd_price": 48600.87,
+      "percent_change_24h": 2.34,
       "percent_change_7d": 0.0,
       "market_cap_usd": 0.0,
       "volume_24h_usd": 0.0,
       "prices": {
-        "AED": 175290.81,
-        "SAR": 178989.94,
-        "QAR": 173739.57,
-        "KWD": 14758.56,
-        "BHD": 17946.72,
-        "OMR": 18352.29
+        "AED": 178486.7,
+        "SAR": 182253.26,
+        "QAR": 176907.17,
+        "KWD": 15003.96,
+        "BHD": 18273.93,
+        "OMR": 18686.89
       }
     },
     "ETH": {
       "name": "ETH",
-      "usd_price": 1443.26,
-      "percent_change_24h": -0.96,
+      "usd_price": 1442.54,
+      "percent_change_24h": 0.58,
       "percent_change_7d": 0.0,
       "market_cap_usd": 0.0,
       "volume_24h_usd": 0.0,
       "prices": {
-        "AED": 5300.37,
-        "SAR": 5412.23,
-        "QAR": 5253.47,
-        "KWD": 446.26,
-        "BHD": 542.67,
-        "OMR": 554.93
+        "AED": 5297.73,
+        "SAR": 5409.52,
+        "QAR": 5250.85,
+        "KWD": 445.34,
+        "BHD": 542.4,
+        "OMR": 554.65
       }
     },
     "BNB": {
       "name": "BNB",
-      "usd_price": 448.29,
-      "percent_change_24h": -0.8,
+      "usd_price": 450.28,
+      "percent_change_24h": 0.8,
       "percent_change_7d": 0.0,
       "market_cap_usd": 0.0,
       "volume_24h_usd": 0.0,
       "prices": {
-        "AED": 1646.35,
-        "SAR": 1681.09,
-        "QAR": 1631.78,
-        "KWD": 138.61,
-        "BHD": 168.56,
-        "OMR": 172.37
+        "AED": 1653.65,
+        "SAR": 1688.55,
+        "QAR": 1639.02,
+        "KWD": 139.01,
+        "BHD": 169.31,
+        "OMR": 173.13
       }
     },
     "SOL": {
       "name": "SOL",
-      "usd_price": 60.62,
-      "percent_change_24h": 1.76,
+      "usd_price": 60.65,
+      "percent_change_24h": 1.24,
       "percent_change_7d": 0.0,
       "market_cap_usd": 0.0,
       "volume_24h_usd": 0.0,
       "prices": {
-        "AED": 222.63,
-        "SAR": 227.32,
-        "QAR": 220.66,
-        "KWD": 18.74,
-        "BHD": 22.79,
-        "OMR": 23.31
+        "AED": 222.74,
+        "SAR": 227.44,
+        "QAR": 220.77,
+        "KWD": 18.72,
+        "BHD": 22.8,
+        "OMR": 23.32
       }
     },
     "XRP": {
       "name": "XRP",
-      "usd_price": 0.8,
-      "percent_change_24h": 0.84,
+      "usd_price": 0.79,
+      "percent_change_24h": 0.51,
       "percent_change_7d": 0.0,
       "market_cap_usd": 0.0,
       "volume_24h_usd": 0.0,
       "prices": {
-        "AED": 2.94,
-        "SAR": 3.0,
-        "QAR": 2.91,
+        "AED": 2.92,
+        "SAR": 2.98,
+        "QAR": 2.89,
         "KWD": 0.25,
         "BHD": 0.3,
         "OMR": 0.31
