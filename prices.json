@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T07:10:59.835329",
+  "last_updated": "2026-12-25T19:06:26.037547",
   "oil": {
     "brent": {
       "AED": 323.99,
@@ -31,72 +31,72 @@
   "crypto": {
     "BTC": {
       "name": "BTC",
-      "usd_price": 49838.87,
-      "percent_change_24h": 2.56,
+      "usd_price": 49447.16,
+      "percent_change_24h": 1.76,
       "percent_change_7d": 0.0,
       "market_cap_usd": 0.0,
       "volume_24h_usd": 0.0,
       "prices": {
-        "AED": 183033.25,
-        "SAR": 186895.76,
-        "QAR": 181413.49,
-        "KWD": 15523.66,
-        "BHD": 18739.42,
-        "OMR": 19162.9
+        "AED": 181594.7,
+        "SAR": 185426.85,
+        "QAR": 179987.66,
+        "KWD": 15401.65,
+        "BHD": 18592.13,
+        "OMR": 19012.28
       }
     },
     "ETH": {
       "name": "ETH",
-      "usd_price": 1576.54,
-      "percent_change_24h": 1.99,
+      "usd_price": 1576.43,
+      "percent_change_24h": 1.98,
       "percent_change_7d": 0.0,
       "market_cap_usd": 0.0,
       "volume_24h_usd": 0.0,
       "prices": {
-        "AED": 5789.84,
-        "SAR": 5912.02,
-        "QAR": 5738.61,
-        "KWD": 491.06,
-        "BHD": 592.78,
-        "OMR": 606.17
+        "AED": 5789.44,
+        "SAR": 5911.61,
+        "QAR": 5738.21,
+        "KWD": 491.02,
+        "BHD": 592.74,
+        "OMR": 606.13
       }
     },
     "BNB": {
       "name": "BNB",
-      "usd_price": 468.6,
-      "percent_change_24h": 2.0,
+      "usd_price": 465.9,
+      "percent_change_24h": 1.41,
       "percent_change_7d": 0.0,
       "market_cap_usd": 0.0,
       "volume_24h_usd": 0.0,
       "prices": {
-        "AED": 1720.93,
-        "SAR": 1757.25,
-        "QAR": 1705.7,
-        "KWD": 145.96,
-        "BHD": 176.19,
-        "OMR": 180.18
+        "AED": 1711.02,
+        "SAR": 1747.12,
+        "QAR": 1695.88,
+        "KWD": 145.12,
+        "BHD": 175.18,
+        "OMR": 179.14
       }
     },
     "SOL": {
       "name": "SOL",
-      "usd_price": 61.86,
-      "percent_change_24h": 2.57,
+      "usd_price": 61.06,
+      "percent_change_24h": 1.24,
       "percent_change_7d": 0.0,
       "market_cap_usd": 0.0,
       "volume_24h_usd": 0.0,
       "prices": {
-        "AED": 227.18,
-        "SAR": 231.97,
-        "QAR": 225.17,
-        "KWD": 19.27,
-        "BHD": 23.26,
-        "OMR": 23.78
+        "AED": 224.24,
+        "SAR": 228.98,
+        "QAR": 222.26,
+        "KWD": 19.02,
+        "BHD": 22.96,
+        "OMR": 23.48
       }
     },
     "XRP": {
       "name": "XRP",
       "usd_price": 0.82,
-      "percent_change_24h": 2.11,
+      "percent_change_24h": 2.01,
       "percent_change_7d": 0.0,
       "market_cap_usd": 0.0,
       "volume_24h_usd": 0.0,
